@@ -1,0 +1,11 @@
+{
+  "name": "tms-ai-scaffold",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Repo-local AI scaffold CLI for TMS / GTMS Backbone",
+  "scripts": {
+    "doctor": "node dist/cli.js doctor",
+    "gate": "node dist/cli.js gate",
+    "sync-codex": "node dist/cli.js sync-codex"
+  }
+}

@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Node / scaffold tool
+node_modules/
+tools/ai-scaffold/node_modules/
+
+# Build / coverage
+build/
+dist/
+!tools/ai-scaffold/dist/
+!tools/ai-scaffold/dist/**
+.coverage
+coverage/
+htmlcov/
+
+# Runtime state
+.omx/
+
+# Repo-local Codex tracked surfaces
+.codex/.sandbox/
+.codex/.sandbox-bin/
+.codex/.sandbox-secrets/
+.codex/.tmp/
+.codex/cache/
+.codex/log/
+.codex/memories/
+.codex/prompts/
+.codex/sessions/
+.codex/tmp/
+.codex/*.json
+.codex/*.jsonl
+.codex/*.sqlite
+.codex/*.sha
+.codex/*.log
+.codex/*.toml
+.codex/.personality_migration
+.codex/auth.json
+.codex/cap_sid
+.codex/installation_id
+.codex/models_cache.json
+.codex/sandbox.log
+.codex/state_5.sqlite
+.codex/*sqlite-shm
+.codex/*sqlite-wal
+.codex/version.json
+
+# Repo-local scaffold temporary areas
+.codex/tasks/tmp/
+.codex/worktrees/*
+!.codex/worktrees/README.md
+.codex/agent-memory/*/MEMORY.md
+
+# Local configuration / secrets
+config/*.json
+!config/*.template.json
+test-results/
+*.local.json
+*.secret.json
+*.secrets.json
+*.key
+*.pem
+*.p12
+*.pfx

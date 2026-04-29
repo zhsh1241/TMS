@@ -1,0 +1,5 @@
+﻿{
+    "endpoint":  "https://oneapi.yanfeng.com/v1",
+    "api_key":  "YOUR_API_KEY_HERE",
+    "deployment":  "gpt-5.4_yfi"
+}
